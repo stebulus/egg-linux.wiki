@@ -1,1 +1,1 @@
-Welcome to the egg-linux wiki!
+[Build results](build-results.json)
