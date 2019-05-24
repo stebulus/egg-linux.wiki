@@ -1,4 +1,4 @@
-# Milestone: egg 0.1
+## Milestone: egg 0.1
 
 Goal: build on current versions of a representative sample of mainstream Linux distributions.
 
