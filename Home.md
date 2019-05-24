@@ -1,1 +1,1 @@
-[Build results](https://github.com/stebulus/egg-linux-build-results)
+[Build reports](https://github.com/stebulus/egg-linux-build-reports)
