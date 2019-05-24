@@ -10,11 +10,11 @@ Here's a representative sample of such distributions:
 * Arch
 * CentOS
 * Debian
-* Gentoo
-* Knoppix
-* Mageia
+* [Gentoo](https://github.com/stebulus/egg-linux/issues/17)
+* [Knoppix](https://github.com/stebulus/egg-linux/issues/15)
+* [Mageia](https://github.com/stebulus/egg-linux/issues/18)
 * OpenSUSE
-* Slackware
+* [Slackware](https://github.com/stebulus/egg-linux/issues/16)
 * Ubuntu
 
 I chose this list by eyeballing [this diagram on Wikipedia](https://upload.wikimedia.org/wikipedia/commons/1/1b/Linux_Distribution_Timeline.svg).  (This method is biased toward distributions that have spawned a lot of variants, rather than ones that are widely used as such.)
