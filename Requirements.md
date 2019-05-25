@@ -20,6 +20,7 @@ One set of software which is _sufficient_ to build Egg Linux is [what Egg Linux 
 * toolchain (binutils, gcc, glibc)
 * userland (bash, coreutils, findutils, grep, sed)
 * tarball tools (gzip, tar)
+
 (Egg Linux also installs `mount`, but it's not needed for building Egg Linux.)
 I don't know exactly which versions of these are needed;
 see [build-reports][] for some empirical information about builds on actual systems.
