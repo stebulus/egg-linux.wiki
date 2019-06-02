@@ -11,7 +11,7 @@ Here's a representative sample of such distributions:
 * CentOS
 * Debian
 * [Gentoo](https://github.com/stebulus/egg-linux/issues/17)
-* [Knoppix](https://github.com/stebulus/egg-linux/issues/15)
+* ~[Knoppix](https://github.com/stebulus/egg-linux/issues/15)~
 * [Mageia](https://github.com/stebulus/egg-linux/issues/18)
 * OpenSUSE
 * [Slackware](https://github.com/stebulus/egg-linux/issues/16)
