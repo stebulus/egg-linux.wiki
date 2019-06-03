@@ -31,5 +31,5 @@ $ python example.py . b34d25323053783a5baf89f2b86b137717901398 |sort -k4
 ```
 The Slackware 14.2 that matches the rest was `x86_64`, like the other working build machines;
 the Slackware 14.2 that has different output is `i686`.
-For egg 0.1 I'm willing to accepts that only `x86_64` build machines work.
+For egg 0.1 I'm willing to accept that only `x86_64` build machines work.
 (See [build reports](https://github.com/stebulus/egg-linux-build-reports) for more.)
