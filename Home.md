@@ -21,12 +21,15 @@ I chose this list by eyeballing [this diagram on Wikipedia](https://upload.wikim
 
 Current status:
 ```
-$ python example.py . b34d25323053783a5baf89f2b86b137717901398
-77b5b291dd004a9fda8f5868959abad83a9316c97a7f55525b347857392c6803 2019-05-26 ./26 Slackware 14.2
+$ python example.py . b34d25323053783a5baf89f2b86b137717901398 |sort -k4
 3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-06-02 ./29 Gentoo Base System release 2.6
 3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-06-02 ./28 Mageia 6
-3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-05-26 ./25 Ubuntu 14.04.5 LTS
 3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-05-29 ./27 Slackware 14.2
+77b5b291dd004a9fda8f5868959abad83a9316c97a7f55525b347857392c6803 2019-05-26 ./26 Slackware 14.2
 3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-05-25 ./24 Ubuntu 14.04.5 LTS
+3d4fc36ef39dfb98522114922115718f4fd2fcb6f20d7382e882534f54ea42ba 2019-05-26 ./25 Ubuntu 14.04.5 LTS
 ```
+The Slackware 14.2 that matches the rest was `x86_64`, like the other working build machines;
+the Slackware 14.2 that has different output is `i686`.
+For egg 0.1 I'm willing to accepts that only `x86_64` build machines work.
 (See [build reports](https://github.com/stebulus/egg-linux-build-reports) for more.)
