@@ -8,28 +8,28 @@ The goals of Egg Linux are to be
 - vanilla, and
 - minimal.
 
-Being *byte-for-byte reproducible* means that
+Being **byte-for-byte reproducible** means that
 anyone can build Egg Linux from source and get the same result.
 In version 0.1, this holds for a limited class of build machines:
 recent `x86_64` versions of mainstream Linux distributions.
 Extending this class is the top priority of the project.
 
-Being able to *reproduce itself* means that
+Being able to **reproduce itself** means that
 it's powerful enough to serve as a practical starting point
 for developing Linux installations that are actually useful.
 In particular, it has a functioning toolchain.
 
-Being *vanilla* means that it uses the more boring option
+Being **vanilla** means that it uses the more boring option
 when there's more than one (e.g., glibc instead of musl).
 
-Being *minimal* means that it doesn't have anything extraneous
+Being **minimal** means that it doesn't have anything extraneous
 to the above goals. There's no X, there's no getty, there's no init.
 (It doesn't mean that we take the smaller option
 when there's more than one: that would often reduce vanillaness.)
 
 ## Status
 
-The current version is *Egg Linux 0.1*.
+The current version is **Egg Linux 0.1**.
 To use it, clone [the github repo][]
 and follow the directions in the `README`.
 Version 0.1 is commit dcd01056ba0423a67c2de98ddd9d0f9282c04c45,
